@@ -1,0 +1,28 @@
+# deployment.yaml
+# Kubernetes Deployment configuration for Flask app
+# Deploys 1 replica of the Flask app
+# Uses label app: flask for pod selection
+# Container listens on port 5000
+# Uses local image flask-hello-world
+# Image pull policy set to IfNotPresent
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: flask-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: flask
+  template:
+    metadata:
+      labels:
+        app: flask
+    spec:
+      containers:
+        - name: flask-container
+          image: flask-hello-world # your local image name
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 5000

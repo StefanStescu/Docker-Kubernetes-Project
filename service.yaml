@@ -1,0 +1,20 @@
+# service.yaml
+# Kubernetes Service configuration for Flask app
+# Exposes the Flask app on port 80
+# Maps to container port 5000
+# Uses ClusterIP type
+# Selects pods with label app: flask
+# This service allows internal communication within the cluster
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: flask-service
+spec:
+  selector:
+    app: flask
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 5000
+  type: ClusterIP
