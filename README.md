@@ -79,18 +79,6 @@ Hello, World from Flask in Docker!
 
 ---
 
-## ✅ Homework Checklist
-
-- [x] Installed Docker via Rancher Desktop
-- [x] Wrote Flask Hello World app
-- [x] Created Dockerfile and built image
-- [x] Ran container and confirmed working
-- [x] Wrote Kubernetes manifests (deployment + service)
-- [x] Deployed to local Kubernetes cluster
-- [x] Verified access via port-forward
-
----
-
 ## 📸 Suggested Screenshots for Submission
 
 - `docker build` output
@@ -99,5 +87,3 @@ Hello, World from Flask in Docker!
 - Browser at `http://localhost:8080`
 
 ---
-
-🎉 Congratulations! You have completed the Docker + Kubernetes homework successfully.
