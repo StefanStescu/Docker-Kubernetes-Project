@@ -76,14 +76,3 @@ Expected output:
 ```
 Hello, World from Flask in Docker!
 ```
-
----
-
-## 📸 Suggested Screenshots for Submission
-
-- `docker build` output
-- Browser at `http://localhost:5000`
-- `kubectl get pods` + `kubectl get svc` output
-- Browser at `http://localhost:8080`
-
----
